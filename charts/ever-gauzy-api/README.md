@@ -1,8 +1,8 @@
-###### based on [Ever-Gauzy](https://github.com/ever-co/ever-gauzy)
+###### based on [Ever-Gauzy](https://github.com/ever-co/gauzy)
 
 # Ever Gauzy API
 
-[Ever Gauzy](https://github.com/ever-co/ever-gauzy) - Open Business Management Platform for Collaborative, On-Demand and Sharing Economies.
+[Ever Gauzy](https://github.com/ever-co/gauzy) - Open Business Management Platform for Collaborative, On-Demand and Sharing Economies.
 
 - Enterprise Resource Planning (ERP) software.
 - Customer Relationship Management (CRM) software.
@@ -19,7 +19,7 @@ helm install ever-co/ever-gauzy-api
 
 ## Introduction
 
-This chart bootstraps a [Ever-Gauzy](https://github.com/ever-co/ever-gauzy) deployment on a [Kubernetes](http://kubernetes.io) cluster using the [Helm](https://helm.sh) package manager.
+This chart bootstraps a [Ever-Gauzy](https://github.com/ever-co/gauzy) deployment on a [Kubernetes](http://kubernetes.io) cluster using the [Helm](https://helm.sh) package manager.
 
 ## Install the Chart
 
@@ -173,5 +173,5 @@ $ # Helm 3
 helm install my-release ever-co/ever-gauzy-api -f values.yaml
 ```
 
-> **Tip**: You can use the default [values.yaml](https://github.com/ever-co/ever-charts/blob/develop/charts/ever-gauzy-api/values.yaml) and look on [examples](https://github.com/ever-co/ever-charts/tree/develop/charts/ever-gauzy-api/examples).
+> **Tip**: You can use the default [values.yaml](https://github.com/ever-co/charts/blob/develop/charts/ever-gauzy-api/values.yaml) and look on [examples](https://github.com/ever-co/charts/tree/develop/charts/ever-gauzy-api/examples).
 
