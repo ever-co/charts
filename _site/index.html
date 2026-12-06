@@ -218,8 +218,8 @@
         );
         const chartImage = chartPrefix[0].toLowerCase();
 
-        const logoUrl = `https://raw.githubusercontent.com/ever-co/ever-charts/develop/_site/assets/logo-${chartImage}.png`;
-        const imageLink = `https://raw.githubusercontent.com/ever-co/ever-charts/develop/_site/assets/${chartImage}-overview.png`;
+        const logoUrl = `https://raw.githubusercontent.com/ever-co/charts/develop/_site/assets/logo-${chartImage}.png`;
+        const imageLink = `https://raw.githubusercontent.com/ever-co/charts/develop/_site/assets/${chartImage}-overview.png`;
         const cardHtml = `
         <article class="card__project">
           <div class="card__img" onclick="convertMarkdownToHTML('${chart}')">
@@ -266,7 +266,7 @@
                     <span>ever-co</span>
                   </a>
 
-                  <a class="project__item" href="https://github.com/ever-co/ever-charts">
+                  <a class="project__item" href="https://github.com/ever-co/charts">
                     <svg
                       width="15"
                       height="14"
@@ -330,7 +330,7 @@
       }
 
       function convertMarkdownToHTML(chart) {
-        var mdFilePath = `https://raw.githubusercontent.com/ever-co/ever-charts/main/charts/${chart}/README.md`;
+        var mdFilePath = `https://raw.githubusercontent.com/ever-co/charts/main/charts/${chart}/README.md`;
 
         fetch(mdFilePath)
           .then((response) => {

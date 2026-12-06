@@ -1,8 +1,8 @@
-###### based on [Ever-Gauzy](https://github.com/ever-co/ever-gauzy)
+###### based on [Ever-Gauzy](https://github.com/ever-co/gauzy)
 
 # Ever Gauzy
 
-[Ever Gauzy](https://github.com/ever-co/ever-gauzy) - Open Business Management Platform for Collaborative, On-Demand and Sharing Economies.
+[Ever Gauzy](https://github.com/ever-co/gauzy) - Open Business Management Platform for Collaborative, On-Demand and Sharing Economies.
 
 - Enterprise Resource Planning (ERP) software.
 - Customer Relationship Management (CRM) software.
@@ -19,7 +19,7 @@ helm install ever-co/ever-gauzy
 
 ## Introduction
 
-This chart bootstraps a [Ever-Gauzy](https://github.com/ever-co/ever-gauzy) deployment on a [Kubernetes](http://kubernetes.io) cluster using the [Helm](https://helm.sh) package manager.
+This chart bootstraps a [Ever-Gauzy](https://github.com/ever-co/gauzy) deployment on a [Kubernetes](http://kubernetes.io) cluster using the [Helm](https://helm.sh) package manager.
 
 ## Install the Chart
 

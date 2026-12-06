@@ -1,4 +1,4 @@
-###### based on [Ever-Teams](https://github.com/ever-co/ever-teams)
+###### based on [Ever-Teams](https://github.com/ever-co/teams)
 
 # Ever Teams Platform
 
@@ -32,7 +32,7 @@ helm install ever-co/ever-teams
 
 ## Introduction
 
-This chart bootstraps a [Ever-Teams](https://github.com/ever-co/ever-teams) deployment on a [Kubernetes](http://kubernetes.io) cluster using the [Helm](https://helm.sh) package manager.
+This chart bootstraps a [Ever-Teams](https://github.com/ever-co/teams) deployment on a [Kubernetes](http://kubernetes.io) cluster using the [Helm](https://helm.sh) package manager.
 
 ## Install the Chart
 
@@ -148,5 +148,5 @@ $ # Helm 3
 helm install my-release ever-co/ever-teams -f values.yaml
 ```
 
-> **Tip**: You can use the default [values.yaml](https://github.com/ever-co/ever-charts/blob/develop/charts/ever-teams/values.yaml) and look on [examples](https://github.com/ever-co/ever-charts/tree/develop/charts/ever-teams/examples).
+> **Tip**: You can use the default [values.yaml](https://github.com/ever-co/charts/blob/develop/charts/ever-teams/values.yaml) and look on [examples](https://github.com/ever-co/charts/tree/develop/charts/ever-teams/examples).
 

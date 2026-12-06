@@ -4,7 +4,7 @@ description: A Helm chart for Ever Gauzy Platform
 type: application
 version: 0.1.9
 appVersion: "1.16.0"
-icon: "https://raw.githubusercontent.com/ever-co/ever-charts/develop/_site/assets/logo-ever-gauzy.png"
+icon: "https://raw.githubusercontent.com/ever-co/charts/develop/_site/assets/logo-ever-gauzy.png"
 keywords:
   - "ever-gauzy"
 dependencies:
@@ -13,8 +13,8 @@ dependencies:
     repository: https://charts.ever.co
 home: https://gauzy.co
 sources:
-  - "https://github.com/ever-co/ever-gauzy"
-  - "https://github.com/ever-co/ever-charts"
+  - "https://github.com/ever-co/gauzy"
+  - "https://github.com/ever-co/charts"
 maintainers:
   - name: Ever Co. LTD
     email: ever@ever.co
