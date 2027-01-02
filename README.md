@@ -1,11 +1,11 @@
 # Ever Helm Charts
 
 [uri_gauzy]: https://ever.co
-[uri_license]: https://www.gnu.org/licenses/agpl-3.0.html
-[uri_license_image]: https://img.shields.io/badge/License-AGPL%20v3-blue.svg
+[uri_license]: https://www.apache.org/licenses/LICENSE-2.0
+[uri_license_image]: https://img.shields.io/badge/License-Apache%202.0-blue.svg
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=ever-co.ever-gauzy-charts)
-[![License: AGPL v3][uri_license_image]][uri_license]
+[![License: Apache 2.0][uri_license_image]][uri_license]
 
 
 ## 🌟 What is it
@@ -46,39 +46,11 @@ If you discover any issue regarding security, please disclose the information re
 
 ## 🛡️ License
 
-We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help and will provide (subject to [acceptance criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)) Enterprise edition license and free hosting option! Feel free to contact us at <mailto:ever@ever.co> to make a request. More details are explained in our [Wiki](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects).
+The code in this repository (Helm charts for the Ever platforms) is open source under the [Apache License, Version 2.0](LICENSE). Copyright © 2023-present, Ever Co. LTD (see [NOTICE](NOTICE)).
 
-Each part of the platform is available under the different licenses. 
+You may use, change and distribute it, in open-source and in closed-source products, under the terms of that license. Please see [LICENSES.md](LICENSES.md) for more information.
 
-### Ever Demand Platform 
-
--   [Ever® Demand™ Platform Community Edition](https://github.com/ever-co/demand/blob/master/LICENSE.md#ever-platform-community-edition-license)
--   [Ever® Demand™ Platform Small Business](https://github.com/ever-co/demand/blob/master/LICENSE.md#ever-platform-small-business-license)
--   [Ever® Demand™ Platform Enterprise](https://github.com/ever-co/demand/blob/master/LICENSE.md#ever-platform-enterprise-license)
-
-#### The default Ever® Demand™ Platform license, without a valid Ever® Demand™ Platform Enterprise or Ever® Demand™ Platform Small Business License agreement, is the Ever® Demand™ Platform Community Edition License.
-
-### Ever Gauzy Platform
-
-- [Ever® Gauzy™ Platform Community Edition](https://github.com/ever-co/gauzy/blob/master/LICENSE.md#gauzy-platform-community-edition-license)
-- [Ever® Gauzy™ Platform Small Business](https://github.com/ever-co/gauzy/blob/master/LICENSE.md#gauzy-platform-small-business-license)
-- [Ever® Gauzy™ Platform Enterprise](https://github.com/ever-co/gauzy/blob/master/LICENSE.md#gauzy-platform-enterprise-license)
-
-#### The default Ever® Gauzy™ Platform license, without a valid Ever® Gauzy™ Platform Enterprise or Ever® Gauzy™ Platform Small Business License agreement, is the Ever® Gauzy™ Platform Community Edition License
-
-### Ever Teams Platform
-
--   [Ever® Teams™ Platform Community Edition](https://github.com/ever-co/teams/blob/master/LICENSE.md##ever-teams-platform-community-edition-license)
--   [Ever® Teams™ Platform Small Business](https://github.com/ever-co/teams/blob/master/LICENSE.md#ever-teams-platform-small-business-license)
--   [Ever® Teams™ Platform Enterprise](https://github.com/ever-co/teams/blob/master/LICENSE.md#ever-teams-platform-enterprise-license)
-
-#### The default Ever® Teams™ Platform license, without a valid Ever® Teams™ Platform Enterprise or Ever® Teams™ Platform Small Business License agreement, is the Ever® Teams™ Platform Community Edition License
-
-### Ever Traduora Platform 
-
-- [GNU Affero General Public License v3.0](https://github.com/ever-co/traduora/blob/develop/LICENSE)
-
-#### Please see [LICENSE](LICENSE.md) for more information on licenses.
+We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help with a free hosting option (subject to [acceptance criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)). Feel free to contact us at <mailto:ever@ever.co> to make a request.
 
 ## ™️ Trademarks
 
