@@ -38,7 +38,7 @@ Content:
 
 Ever® Platform follows good security practices, but 100% security cannot be guaranteed in any software!
 Ever® Platform is provided AS IS without any warranty. Use at your own risk!
-See more details in the [LICENSE](LICENSE.md).
+See more details in the [LICENSE](LICENSE).
 
 In a production setup, all client-side to server-side (backend, APIs) communications should be encrypted using HTTPS/WSS/SSL (REST APIs, GraphQL endpoint, Socket.io WebSockets, etc.).
 
@@ -96,7 +96,7 @@ See our contributors lists in each repository under https://github.com/ever-co.
 
 ## ©️ Copyright
 
-#### Copyright © 2023-present, Ever Co. LTD. All rights reserved
+#### Copyright © 2023-present, Ever Co. LTD
 
 ## 🔥 P.S
 
