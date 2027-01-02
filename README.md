@@ -96,7 +96,7 @@ See our contributors lists in each repository under https://github.com/ever-co.
 
 ## ©️ Copyright
 
-#### Copyright © 2023-present, Ever Co. LTD. All rights reserved
+#### Copyright © 2023-present, Ever Co. LTD
 
 ## 🔥 P.S
 
